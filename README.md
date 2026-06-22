@@ -1,4 +1,6 @@
-﻿# AuraGenics — Rewriting the Code of Life
+﻿> [!NOTE]
+> This project was developed as part of an Upwork contract.
+# AuraGenics — Rewriting the Code of Life
 
 A premium, modern landing page for **AuraGenics**, a next-generation biotech platform focused on precision genomics, AI-driven molecular discovery, and clinical validation workflows.
 
@@ -24,3 +26,4 @@ To run the project locally:
    ```bash
    python -m http.server 8000
    ```
+
